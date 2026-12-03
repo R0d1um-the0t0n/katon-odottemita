@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel Admin — Katon Odottemita</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07142e">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/js/config.js" defer></script>
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+  <!-- ================= LAYAR LOGIN ADMIN ================= -->
+  <main class="auth" id="auth-screen">
+    <section class="auth__card" aria-labelledby="auth-title">
+      <div class="auth__brand">
+        <img src="/assets/img/oc.png" alt="OC Katon Odottemita" width="60" height="98" class="auth__oc">
+        <div>
+          <h1 id="auth-title" class="auth__title">Panel Admin</h1>
+          <p class="auth__sub">Katon Odottemita · Khusus Pengelola</p>
+        </div>
+      </div>
+
+      <p class="auth__note">
+        Hanya admin dengan akses tulis ke repository GitHub yang dapat mengubah isi website.
+        Pengunjung umum hanya bisa melihat halaman publik.
+      </p>
+
+      <form id="login-form" class="form" novalidate>
+        <div class="field">
+          <label for="gh-repo">Repository GitHub (<code>username/nama-repo</code>)</label>
+          <input id="gh-repo" type="text" placeholder="contoh: yamanishi/katon-odottemita" required autocomplete="off">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="gh-branch">Branch</label>
+            <input id="gh-branch" type="text" value="main" required autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="gh-base">Subfolder (opsional)</label>
+            <input id="gh-base" type="text" placeholder="kosongkan jika di root" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="gh-token">GitHub Personal Access Token</label>
+          <input id="gh-token" type="password" placeholder="github_pat_..." required autocomplete="off">
+          <small class="hint">
+            Token tidak disimpan di browser/kode (otomatis hilang saat tab ditutup).
+            Gunakan Fine-grained Token dengan izin <strong>Contents: Read and write</strong> khusus repo ini.
+          </small>
+        </div>
+
+        <p class="alert alert--error" id="login-error" hidden></p>
+
+        <button type="submit" class="btn btn--primary btn--full" id="btn-login">Masuk sebagai Admin</button>
+      </form>
+
+      <div class="auth__divider"><span>atau</span></div>
+
+      <div class="auth__footer">
+        <button type="button" class="btn btn--outline btn--full" id="btn-local-mode">
+          Buka Mode Preview Lokal (Unduh config.js)
+        </button>
+        <a href="/" class="auth__back">← Kembali ke Website Publik</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= DASHBOARD ADMIN ================= -->
+  <div class="app" id="admin-app" hidden>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__brand">
+          <img src="/assets/img/oc.png" alt="OC Katon Odottemita" class="topbar__oc">
+          <div>
+            <strong>Admin Katon Odottemita</strong>
+            <span class="topbar__mode" id="mode-badge">Terhubung ke GitHub</span>
+          </div>
+        </div>
+
+        <div class="topbar__actions">
+          <a href="/" class="btn btn--ghost btn--sm" target="_blank" rel="noopener noreferrer">Lihat Website</a>
+          <button type="button" class="btn btn--primary btn--sm" id="btn-publish">Simpan &amp; Publish</button>
+          <button type="button" class="btn btn--danger-outline btn--sm" id="btn-logout">Keluar</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- Status / notifikasi -->
+      <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+      <!-- Tab navigasi -->
+      <nav class="tabs" role="tablist" aria-label="Kategori konten">
+        <button type="button" class="tab is-active" role="tab" aria-selected="true" data-tab="info">Info &amp; Link</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="events">Event (<span id="count-events">0</span>)</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="setlist">Setlist (<span id="count-setlist">0</span>)</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="photos">Galeri Foto (<span id="count-photos">0</span>)</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-tab="videos">Video YouTube (<span id="count-videos">0</span>)</button>
+      </nav>
+
+      <!-- ===== TAB 1: INFO UMUM ===== -->
+      <section class="panel" id="tab-info" role="tabpanel">
+        <div class="panel__head">
+          <h2>Info Umum &amp; Link Download</h2>
+          <p>Ubah nama komunitas, pengelola, Instagram, dan folder utama dokumentasi.</p>
+        </div>
+        <div class="card form">
+          <div class="field-row">
+            <div class="field">
+              <label for="cfg-site">Nama Website / Komunitas</label>
+              <input id="cfg-site" type="text">
+            </div>
+            <div class="field">
+              <label for="cfg-pengelola">Pengelola</label>
+              <input id="cfg-pengelola" type="text">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="cfg-ig-url">Link Instagram</label>
+              <input id="cfg-ig-url" type="url" placeholder="https://www.instagram.com/...">
+            </div>
+            <div class="field">
+              <label for="cfg-ig-handle">Username Instagram</label>
+              <input id="cfg-ig-handle" type="text" placeholder="@katon.odottemita">
+            </div>
+          </div>
+          <div class="field">
+            <label for="cfg-doc-url">Link Folder Dokumentasi Utama (Google Drive / dsb.)</label>
+            <input id="cfg-doc-url" type="url" placeholder="https://drive.google.com/drive/folders/...">
+            <small class="hint">Dipakai untuk tombol “Download Dokumentasi” dan “Download Semua Dokumentasi”.</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TAB 2: EVENT ===== -->
+      <section class="panel" id="tab-events" role="tabpanel" hidden>
+        <div class="panel__head">
+          <h2>Kelola Event</h2>
+          <button type="button" class="btn btn--yellow btn--sm" id="btn-add-event">+ Tambah Event</button>
+        </div>
+        <div class="list" id="admin-events"></div>
+      </section>
+
+      <!-- ===== TAB 3: SETLIST ===== -->
+      <section class="panel" id="tab-setlist" role="tabpanel" hidden>
+        <div class="panel__head">
+          <h2>Kelola Main Setlist</h2>
+          <button type="button" class="btn btn--yellow btn--sm" id="btn-add-song">+ Tambah Lagu</button>
+        </div>
+        <div class="list" id="admin-setlist"></div>
+      </section>
+
+      <!-- ===== TAB 4: GALERI FOTO ===== -->
+      <section class="panel" id="tab-photos" role="tabpanel" hidden>
+        <div class="panel__head">
+          <h2>Kelola Galeri Foto</h2>
+          <label class="btn btn--yellow btn--sm upload-btn">
+            + Unggah Foto Baru
+            <input type="file" id="photo-upload" accept="image/jpeg,image/png,image/webp" multiple hidden>
+          </label>
+        </div>
+        <p class="panel__hint">Foto yang diunggah otomatis dikompres (maks. lebar 1600 px) agar ringan di Vercel. Klik <strong>Simpan &amp; Publish</strong> untuk mengunggah ke GitHub.</p>
+        <div class="photo-grid" id="admin-photos"></div>
+      </section>
+
+      <!-- ===== TAB 5: VIDEO YOUTUBE ===== -->
+      <section class="panel" id="tab-videos" role="tabpanel" hidden>
+        <div class="panel__head">
+          <h2>Kelola Video YouTube</h2>
+          <button type="button" class="btn btn--yellow btn--sm" id="btn-add-video">+ Tambah Video</button>
+        </div>
+        <p class="panel__hint">Kamu bisa menempel link YouTube utuh (mis. <code>https://youtu.be/...</code> atau <code>https://www.youtube.com/watch?v=...</code>) — ID video otomatis diambil.</p>
+        <div class="list" id="admin-videos"></div>
+      </section>
+
+      <!-- Bar bawah -->
+      <div class="bottom-bar">
+        <span id="dirty-indicator" class="dirty-indicator">Belum ada perubahan.</span>
+        <div class="bottom-bar__actions">
+          <button type="button" class="btn btn--outline btn--sm" id="btn-download-config">Unduh config.js</button>
+          <button type="button" class="btn btn--primary btn--sm" id="btn-publish-bottom">Simpan &amp; Publish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

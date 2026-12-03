@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Tandai bahwa JavaScript aktif (dipakai CSS untuk animasi reveal) -->
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+
+  <!-- ===== SEO dasar ===== -->
+  <title>Katon Odottemita — Random Play Dance Jejepangan di Ciayumajakuning</title>
+  <meta name="description" content="Katon Odottemita adalah penyelenggara Random Play Dance (RPD) bertema Jejepangan pertama dan satu-satunya di Ciayumajakuning (Cirebon, Indramayu, Majalengka, Kuningan). Lihat jadwal event 2026, setlist, galeri foto, dan video dokumentasi.">
+  <meta name="keywords" content="Katon Odottemita, Random Play Dance, RPD, Jejepangan, Cirebon, Indramayu, Majalengka, Kuningan, Ciayumajakuning, anime, J-pop, Vocaloid, cosplay">
+  <meta name="author" content="Katon Odottemita — Yamanishi">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://katon-odottemita.vercel.app/">
+  <meta name="theme-color" content="#2484e0">
+
+  <!-- ===== Open Graph ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Katon Odottemita">
+  <meta property="og:title" content="Katon Odottemita — Random Play Dance Jejepangan di Ciayumajakuning">
+  <meta property="og:description" content="RPD bertema Jejepangan pertama & satu-satunya di Ciayumajakuning. Jadwal event 2026, setlist, galeri, dan dokumentasi.">
+  <meta property="og:url" content="https://katon-odottemita.vercel.app/">
+  <meta property="og:image" content="https://katon-odottemita.vercel.app/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Poster Katon Odottemita — Random Play Dance Jejepangan">
+
+  <!-- ===== Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Katon Odottemita — Random Play Dance Jejepangan di Ciayumajakuning">
+  <meta name="twitter:description" content="RPD bertema Jejepangan pertama & satu-satunya di Ciayumajakuning.">
+  <meta name="twitter:image" content="https://katon-odottemita.vercel.app/assets/img/og-image.jpg">
+
+  <!-- ===== Ikon ===== -->
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/logo.svg">
+
+  <!-- ===== Google Fonts (preconnect + display=swap) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="/css/style.css?v=3">
+
+  <!-- ===== Data terstruktur (Schema.org) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Katon Odottemita",
+    "url": "https://katon-odottemita.vercel.app/",
+    "logo": "https://katon-odottemita.vercel.app/assets/img/logo.svg",
+    "description": "Penyelenggara Random Play Dance bertema Jejepangan pertama dan satu-satunya di Ciayumajakuning.",
+    "areaServed": ["Cirebon", "Indramayu", "Majalengka", "Kuningan"],
+    "sameAs": ["https://www.instagram.com/katon.odottemita/"]
+  }
+  </script>
+
+  <!-- JS di-load dengan defer: config dulu, lalu logika utama -->
+  <script src="/js/config.js?v=3" defer></script>
+  <script src="/js/main.js?v=3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- Wadah kelopak sakura (diisi oleh main.js) -->
+  <div class="sakura" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <nav class="container navbar__inner" aria-label="Navigasi utama">
+      <a href="#beranda" class="logo" aria-label="Katon Odottemita — ke beranda">
+        <img class="logo__oc" src="/assets/img/oc.png" alt="Maskot OC Katon Odottemita" width="411" height="677">
+        <span class="logo__text">Katon<span>Odottemita</span></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#beranda" class="nav-link">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#event" class="nav-link">Event</a></li>
+        <li><a href="#setlist" class="nav-link">Setlist</a></li>
+        <li><a href="#galeri" class="nav-link">Galeri</a></li>
+        <li><a href="#dokumentasi" class="nav-link">Dokumentasi</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <div class="navbar__controls">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false" title="Ganti mode terang / gelap">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a1 1 0 0 1-1-1V2a1 1 0 1 1 2 0v1.5a1 1 0 0 1-1 1zm0 17.5a1 1 0 0 1-1-1v-1.5a1 1 0 1 1 2 0V21a1 1 0 0 1-1 1zm7.5-9a1 1 0 0 1 0-2H21a1 1 0 1 1 0 2h-1.5zM3 13a1 1 0 1 1 0-2h1.5a1 1 0 1 1 0 2H3zm14.3-5.9a1 1 0 0 1 0-1.4l1.1-1.1a1 1 0 1 1 1.4 1.4l-1.1 1.1a1 1 0 0 1-1.4 0zM4.2 19.8a1 1 0 0 1 0-1.4l1.1-1.1a1 1 0 0 1 1.4 1.4l-1.1 1.1a1 1 0 0 1-1.4 0zm14.2 0-1.1-1.1a1 1 0 0 1 1.4-1.4l1.1 1.1a1 1 0 0 1-1.4 1.4zM5.3 7.1 4.2 6a1 1 0 0 1 1.4-1.4l1.1 1.1a1 1 0 0 1-1.4 1.4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__halftone" aria-hidden="true"></div>
+      <div class="hero__stripes" aria-hidden="true"></div>
+      <div class="hero__jp-vertical" aria-hidden="true">踊ってみた</div>
+
+      <div class="container hero__content">
+        <div class="hero__badges">
+          <span class="badge badge--pink">RPD 2026</span>
+          <span class="badge badge--yellow">Ciayumajakuning</span>
+        </div>
+
+        <p class="hero__jp" lang="ja">踊ってみた</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__title-line">Katon</span>
+          <span class="hero__title-line hero__title-line--grad">Odottemita</span>
+        </h1>
+        <p class="hero__subtitle">Random Play Dance Jejepangan Pertama &amp; Satu-satunya di Ciayumajakuning</p>
+        <p class="hero__regions">Cirebon · Indramayu · Majalengka · Kuningan</p>
+
+        <div class="hero__cta">
+          <a href="#event" class="btn btn--primary">Lihat Event</a>
+          <a href="https://www.instagram.com/katon.odottemita/" class="btn btn--ghost js-instagram" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+            Ikuti di Instagram
+          </a>
+        </div>
+      </div>
+
+      <a href="#tentang" class="hero__scroll" aria-label="Gulir ke bagian Tentang">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ================= TENTANG ================= -->
+    <section class="section section--about" id="tentang" aria-labelledby="tentang-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker" lang="ja">私たちについて</span>
+          <h2 class="section__title" id="tentang-title">Tentang Kami</h2>
+        </header>
+
+        <div class="about reveal">
+          <p><strong>Katon Odottemita</strong> adalah penyelenggara <strong>Random Play Dance (RPD)</strong> bertema Jejepangan pertama dan satu-satunya di <strong>Ciayumajakuning</strong> — Cirebon, Indramayu, Majalengka, dan Kuningan.</p>
+          <p>Lagu diputar acak, siapa pun yang hafal koreografinya langsung maju ke tengah lingkaran. Dari Vocaloid, anisong, J-pop, sampai lagu idol, semuanya jadi “panggung” bersama untuk para wibu, cosplayer, dan pecinta dance.</p>
+          <p>Komunitas ini dikelola oleh <strong>Yamanishi</strong> dengan satu misi sederhana: “Siapa pun boleh menari, tak perlu malu, yang penting seru!”</p>
+        </div>
+
+        <ul class="stats" aria-label="Statistik Katon Odottemita">
+          <li class="stat-card reveal">
+            <span class="stat-card__jp" lang="ja">一番</span>
+            <span class="stat-card__num"><span aria-hidden="true">#</span><span class="counter" data-count="first">1</span></span>
+            <span class="stat-card__label">Pertama di Ciayumajakuning</span>
+          </li>
+          <li class="stat-card reveal">
+            <span class="stat-card__jp" lang="ja">イベント</span>
+            <span class="stat-card__num"><span class="counter" data-count="events">7</span></span>
+            <span class="stat-card__label">Event di 2026</span>
+          </li>
+          <li class="stat-card reveal">
+            <span class="stat-card__jp" lang="ja">曲</span>
+            <span class="stat-card__num"><span class="counter" data-count="songs">22</span></span>
+            <span class="stat-card__label">Lagu Setlist</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= EVENT ================= -->
+    <section class="section section--event" id="event" aria-labelledby="event-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker" lang="ja">イベント 2026</span>
+          <h2 class="section__title" id="event-title">Event 2026</h2>
+          <p class="section__desc">Jadwal Random Play Dance Katon Odottemita sepanjang tahun 2026. Label status diperbarui otomatis sesuai tanggal hari ini.</p>
+        </header>
+
+        <!-- Diisi otomatis dari CONFIG.EVENTS -->
+        <ol class="timeline" id="event-list"></ol>
+      </div>
+    </section>
+
+    <!-- ================= SETLIST ================= -->
+    <section class="section section--setlist" id="setlist" aria-labelledby="setlist-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker" lang="ja">セットリスト</span>
+          <h2 class="section__title" id="setlist-title">Main Setlist</h2>
+          <p class="section__desc">Lagu-lagu andalan yang sering diputar di RPD kami. Hafalkan koreonya, ya!</p>
+        </header>
+
+        <div class="playlist reveal">
+          <div class="playlist__top">
+            <div class="playlist__cover" aria-hidden="true"><span lang="ja">踊</span></div>
+            <div class="playlist__info">
+              <span class="playlist__type">Playlist</span>
+              <h3 class="playlist__name">Katon Odottemita — Main Setlist</h3>
+              <p class="playlist__meta" id="setlist-count" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="search">
+            <label for="setlist-search" class="visually-hidden">Cari lagu atau artis</label>
+            <svg class="icon search__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg>
+            <input type="search" id="setlist-search" class="search__input" placeholder="Cari judul lagu atau artis…" autocomplete="off">
+          </div>
+
+          <div class="playlist__head" aria-hidden="true">
+            <span>#</span><span>Judul</span><span>Artis</span>
+          </div>
+          <!-- Diisi otomatis dari CONFIG.SETLIST -->
+          <ol class="playlist__list" id="setlist-list"></ol>
+          <p class="empty" id="setlist-empty" hidden>Tidak ada lagu yang cocok dengan pencarianmu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERI ================= -->
+    <section class="section section--gallery" id="galeri" aria-labelledby="galeri-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker" lang="ja">ギャラリー</span>
+          <h2 class="section__title" id="galeri-title">Galeri Foto</h2>
+          <p class="section__desc">Momen-momen seru dari setiap event. Klik foto untuk memperbesar, atau unduh langsung.</p>
+        </header>
+
+        <div class="gallery-bar">
+          <p class="gallery-bar__info" id="gallery-info" aria-live="polite"></p>
+          <a class="btn btn--small btn--yellow" id="gallery-download-all" href="#" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 18h16v2H4z"/></svg>
+            <span>Download Semua</span>
+          </a>
+        </div>
+
+        <!-- Grid masonry (diisi otomatis dari CONFIG.PHOTOS) -->
+        <div class="gallery" id="gallery"></div>
+        <p class="empty" id="gallery-empty" hidden>Belum ada foto untuk event ini. Nantikan, ya!</p>
+      </div>
+    </section>
+
+    <!-- ================= DOKUMENTASI VIDEO ================= -->
+    <section class="section section--video" id="dokumentasi" aria-labelledby="video-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker" lang="ja">ドキュメンタリー</span>
+          <h2 class="section__title" id="video-title">Dokumentasi Video</h2>
+          <p class="section__desc">Tonton ulang keseruan RPD di setiap event. Video baru dimuat saat kamu menekan tombol putar.</p>
+        </header>
+
+        <!-- Diisi otomatis dari CONFIG.VIDEOS -->
+        <div class="videos" id="video-list"></div>
+
+        <div class="video-cta reveal">
+          <a class="btn btn--primary js-download-doc" href="#" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 18h16v2H4z"/></svg>
+            Download Dokumentasi
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+    <section class="section section--contact" id="kontak" aria-labelledby="kontak-title">
+      <div class="container">
+        <div class="contact reveal">
+          <span class="section__kicker" lang="ja">また会おうね！</span>
+          <h2 class="contact__title" id="kontak-title">“Ikuti Random Play Dance berikutnya!”</h2>
+          <p class="contact__text">Info event terbaru, open registrasi, dan dokumentasi selalu kami umumkan lebih dulu di Instagram.</p>
+          <a href="https://www.instagram.com/katon.odottemita/" class="btn btn--primary btn--large js-instagram" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+            @katon.odottemita
+          </a>
+          <p class="contact__managed">Dikelola oleh <strong>Yamanishi</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#beranda" class="logo logo--footer" aria-label="Katon Odottemita — kembali ke atas">
+        <img class="logo__oc" src="/assets/img/oc.png" alt="Maskot OC Katon Odottemita" width="411" height="677">
+        <span class="logo__text">Katon<span>Odottemita</span></span>
+      </a>
+      <p class="footer__tagline">Random Play Dance Jejepangan · Ciayumajakuning</p>
+      <p class="footer__copy">© <span id="year">2026</span> Katon Odottemita. Dikelola oleh Yamanishi.</p>
+      <a href="https://www.instagram.com/katon.odottemita/" class="footer__ig js-instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram Katon Odottemita">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan foto" hidden>
+    <button class="lightbox__btn lightbox__close" id="lb-close" type="button" aria-label="Tutup foto">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__prev" id="lb-prev" type="button" aria-label="Foto sebelumnya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.4 4 17 5.4 10.4 12l6.6 6.6-1.6 1.4-8-8z"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lb-img" src="" alt="">
+      <figcaption class="lightbox__caption">
+        <span id="lb-caption"></span>
+        <span class="lightbox__counter" id="lb-counter"></span>
+        <a class="btn btn--small btn--yellow" id="lb-download" href="#" download>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM4 18h16v2H4z"/></svg>
+          Download
+        </a>
+      </figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__next" id="lb-next" type="button" aria-label="Foto berikutnya">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.6 4 7 5.4 13.6 12 7 18.6 8.6 20l8-8z"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= MODAL DAFTAR GOOGLE DRIVE DOKUMENTASI ================= -->
+  <div class="drive-modal" id="drive-modal" role="dialog" aria-modal="true" aria-labelledby="drive-modal-title" hidden>
+    <div class="drive-modal__card">
+      <div class="drive-modal__head">
+        <h2 class="drive-modal__title" id="drive-modal-title">Folder Dokumentasi Google Drive</h2>
+        <button class="drive-modal__close" id="drive-close" type="button" aria-label="Tutup daftar folder">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+        </button>
+      </div>
+      <p class="drive-modal__desc">Pilih event untuk membuka folder dokumentasi di Google Drive:</p>
+      <ul class="drive-modal__list" id="drive-modal-list"></ul>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="noscript">Aktifkan JavaScript untuk melihat jadwal event, setlist, galeri, dan video secara lengkap.</p>
+  </noscript>
+</body>
+</html>
